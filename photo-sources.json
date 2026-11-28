@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "kashmir",
+    "place": "Dal Lake, Kashmir",
+    "file": "View of Dal Lake with Houseboats and Shikaras.jpg",
+    "author": "Vishalmgs",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Dal_Lake_with_Houseboats_and_Shikaras.jpg"
+  },
+  {
+    "slug": "goa",
+    "place": "Palolem Beach, Goa",
+    "file": "Palolem beach.jpg",
+    "author": "Satyajit Nayak",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Palolem_beach.jpg"
+  },
+  {
+    "slug": "kerala",
+    "place": "Kerala backwaters",
+    "file": "A Houseboat in Backwaters of Kerala.jpg",
+    "author": "RndmCrs",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Houseboat_in_Backwaters_of_Kerala.jpg"
+  },
+  {
+    "slug": "himachal",
+    "place": "Solang Valley, Manali",
+    "file": "Solang valley in manali.jpg",
+    "author": "TulikaPriyadarshini",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Solang_valley_in_manali.jpg"
+  },
+  {
+    "slug": "andaman",
+    "place": "Radhanagar Beach",
+    "file": "Radhanagar Beach (Swaraj Dweep), Andaman and Nicobar Island.jpg",
+    "author": "Travelira",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Radhanagar_Beach_%28Swaraj_Dweep%29%2C_Andaman_and_Nicobar_Island.jpg"
+  },
+  {
+    "slug": "rajasthan",
+    "place": "Hawa Mahal, Jaipur",
+    "file": "Hawa Mahal in Jaipur, India.jpg",
+    "author": "Prajeshdutta",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hawa_Mahal_in_Jaipur%2C_India.jpg"
+  },
+  {
+    "slug": "dubai",
+    "place": "Dubai skyline",
+    "file": "Skyline of Dubai.png",
+    "author": "DaneKH",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Dubai.png"
+  },
+  {
+    "slug": "maldives",
+    "place": "Maldives water bungalows",
+    "file": "Water Bungalows - Rannalhi, Maldives - 2016.jpg",
+    "author": "Saumesh Kumar",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Water_Bungalows_-_Rannalhi%2C_Maldives_-_2016.jpg"
+  },
+  {
+    "slug": "bali",
+    "place": "Ulun Danu Bratan, Bali",
+    "file": "Ulun Danu Bratan Bali.jpg",
+    "author": "Jorge Franganillo",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ulun_Danu_Bratan_Bali.jpg"
+  },
+  {
+    "slug": "thailand",
+    "place": "Maya Bay, Thailand",
+    "file": "Maya Bay, Koh Phi Phi, Krabi, Thailand.jpg",
+    "author": "Vyacheslav Argenberg",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Maya_Bay%2C_Koh_Phi_Phi%2C_Krabi%2C_Thailand.jpg"
+  },
+  {
+    "slug": "vietnam",
+    "place": "Ha Long Bay, Vietnam",
+    "file": "Hạ Long Bay, Vietnam 1.jpg",
+    "author": "Mustang Joe",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:H%E1%BA%A1_Long_Bay%2C_Vietnam_1.jpg"
+  },
+  {
+    "slug": "europe",
+    "place": "Lauterbrunnen, Switzerland",
+    "file": "Lauterbrunnen Valley (50094290591).jpg",
+    "author": "kuhnmi",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Lauterbrunnen_Valley_%2850094290591%29.jpg"
+  }
+]

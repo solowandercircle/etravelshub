@@ -1,0 +1,1 @@
+Original SVG artwork remains as a fallback until install_photos.py succeeds. See photo-sources.json and photo-credits.html for selected real photos and licences. The installer creates local WebP files and activates them.
